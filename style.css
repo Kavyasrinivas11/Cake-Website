@@ -1,0 +1,142 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Playwrite PL", cursive;
+}
+body{
+    background-color: rgb(231, 187, 238);
+    overflow-x: hidden;
+}
+header{
+    width: 100%;
+    height: 60px;
+    background-color: transparent;
+    top:0;
+    font-size:xx-large;
+    position:fixed;
+    margin-bottom: 50px;
+}
+header h1 {
+  font-optical-sizing: auto;
+  font-weight:400;
+  color:rgb(236, 6, 148);
+  padding-top: 20px;
+  font-style: normal;    
+}
+#banner{
+    background-image: url('https://cdn.pixabay.com/photo/2017/01/11/11/33/cake-1971552_1280.jpg');
+    width: 100%;
+    height: 900px;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+#banner div{
+    position:absolute;
+    font-size:x-large;
+    left:30%;
+    top:30%;
+    border: 2px solid purple;
+   background-color:#FFFFFFBF;
+    border-radius: 30px;
+    padding: 40px;
+    border: none;
+    box-shadow:  20px 20px 60px #c9cad2;
+} 
+#banner div h1{
+    color: aliceblue;
+    text-shadow: 3px 5px 7px purple;
+}
+#banner button{
+    width:150px ;
+    height: 70px;
+    margin-left: 240px;
+    border-radius: 20px;
+    font-size: 18px;
+    margin-top: 25px;
+    color: rgb(187, 141, 81);
+    background-color:black;
+}
+#banner button:hover{
+    color:burlywood ;
+    background-color:rgb(69, 66, 66);
+}
+h1{
+    padding-top: 50px;
+    font-size: 50px;
+}
+.row{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: black;
+    width:1480px;
+    height:580px;
+    margin:90px;
+}
+.col img{
+    width:600px;
+    height:580px;
+}
+.col p{
+     font-family: "Bitter", serif;
+    color: bisque;
+    margin: 50px;
+    padding: 20px;
+    font-size: x-large;
+}
+.cols{
+    color: rgb(13, 56, 56);
+    width: 200px;
+    height: 250px;
+}
+.cols img{
+    padding-top: 15px;
+}
+.cols img:hover {
+   animation: fadeIn 0.9s ease-in-out forwards;
+}
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.cols p{
+     font-family: "Bitter", serif;
+    padding-left: 64px;
+    font-size: 26px;
+    background-color:rgb(232, 150, 211) ;
+    color: azure;
+}
+.rows{
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    width:980px;
+    height:400px;
+    margin-left: 400px;
+}
+.cl{
+    width: 1060px;
+    height:280px;
+     padding: 25px;
+     background: linear-gradient(135deg, #f3c3d5, #95657b);
+    border: 1px solid black;
+    font-size: 17px;
+    margin: 10px;
+}
+.cl p,.cl h2{
+    align-items: center;
+    text-align: justify;
+}
+footer{
+    background-color:#000;
+    color: #f2e6d9;
+    width: 100%;
+    height: 460px;
+    padding-top: 70px;
+}
+
